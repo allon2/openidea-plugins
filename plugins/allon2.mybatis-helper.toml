@@ -54,7 +54,11 @@ sha256 = "7709bb09d30859b6095c4afe45e1e4d3da1c7fd727b8265e749ca509c868881e"
 # position() is O(n) per call) and the declaration scanners re-swept all
 # collected declarations per }; both now cost one linear pass, with ranges
 # unchanged (asserted against the SDK's answers in new tests).
+# The v0.7.3 release asset was replaced after the registry review: the
+# package now ships the full Apache-2.0 LICENSE and the SDK NOTICE
+# (outside the signed digest, as the official pack places them), so the
+# checksum below is the latest re-signed package's.
 [[versions]]
 version = "0.7.3"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.3/allon2.mybatis-helper-0.7.3.oiplugin"
-sha256 = "80d3994f4a9b84a7f280d5b50f5be7a8beacc884a4d58f8a846f7b4e27c61cb8"
+sha256 = "f7a4ed89b9658921d709241456b3f23e82a995a8f621667667df0cffd01316ef"
