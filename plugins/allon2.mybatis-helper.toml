@@ -46,3 +46,15 @@ sha256 = "35a33adb57a8b161eb4f3de5aa7da2141b01bfaf83fff312c55d1fe6164c9295"
 version = "0.7.2"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.2/allon2.mybatis-helper-0.7.2.oiplugin"
 sha256 = "7709bb09d30859b6095c4afe45e1e4d3da1c7fd727b8265e749ca509c868881e"
+
+# 0.7.3 fixes the CPU-budget crash: background indexing over a large service
+# class died with "exceeded its CPU budget (5000000000 fuel per call)" and
+# restarted into the same crash. Five scanners converted each match's offset
+# to a line/column by rescanning the file from the start per call (the SDK's
+# position() is O(n) per call) and the declaration scanners re-swept all
+# collected declarations per }; both now cost one linear pass, with ranges
+# unchanged (asserted against the SDK's answers in new tests).
+[[versions]]
+version = "0.7.3"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.3/allon2.mybatis-helper-0.7.3.oiplugin"
+sha256 = "80d3994f4a9b84a7f280d5b50f5be7a8beacc884a4d58f8a846f7b4e27c61cb8"
