@@ -82,3 +82,15 @@ sha256 = "f7a4ed89b9658921d709241456b3f23e82a995a8f621667667df0cffd01316ef"
 version = "0.7.4"
 package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.4/allon2.mybatis-helper-0.7.4.oiplugin"
 sha256 = "ea37e31b7b1b724c31d776e2c2233fa01a496791842b8d245bd912b911454ed5"
+
+# 0.7.42 adds Wrap in CDATA: right-click a selected SQL fragment in any
+# editor and pick MyBatis Helper → Wrap in CDATA — the selection is wrapped
+# in <![CDATA[…]]> in place, one undoable edit (mapper XML holds SQL with
+# <, <=, && that XML would otherwise read as markup). Re-running on wrapped
+# text does not nest the markers; a selection containing ]]> (unrepresentable
+# inside CDATA) is refused; a cursor is told to select text first. The plugin
+# now requires the editor.write capability.
+[[versions]]
+version = "0.7.42"
+package = "https://github.com/allon2/mybatis-helper/releases/download/v0.7.42/allon2.mybatis-helper-0.7.42.oiplugin"
+sha256 = "6765da4253d74a4bd2252b4aabff84c779a436a5e869802be084d4c71aeda99a"
