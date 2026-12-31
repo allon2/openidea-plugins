@@ -5,3 +5,8 @@ suggest = ["pom.xml", "build.gradle", "build.gradle.kts"]
 version = "0.1.0"
 package = "https://github.com/allon2/spring-helper/releases/download/v0.1.0/allon2.spring-helper-0.1.0.oiplugin"
 sha256 = "c45491841661449ffa2811279234b00e24d5cb736240d8af83541eb8a64fb656"
+
+[[versions]]
+version = "0.1.1"
+package = "https://github.com/allon2/spring-helper/releases/download/v0.1.1/allon2.spring-helper-0.1.1.oiplugin"
+sha256 = "f71d0cff3126850393a8e19690ee296b98f548ce3b79e34edd352e5691edd850"
