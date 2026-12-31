@@ -9,4 +9,4 @@ sha256 = "c45491841661449ffa2811279234b00e24d5cb736240d8af83541eb8a64fb656"
 [[versions]]
 version = "0.1.1"
 package = "https://github.com/allon2/spring-helper/releases/download/v0.1.1/allon2.spring-helper-0.1.1.oiplugin"
-sha256 = "b1710ce6aa9b2e4c374afc63cbf13755b46f24724e0d93585888650d50938896"
+sha256 = "054180c5337d1de5b5390b24f1d062ebd96586b7be6f726b2fcf336dda00192f"
